@@ -15,6 +15,7 @@
 VideoPreviewPopup* VideoPreviewPopup::create() {
     auto ret = new VideoPreviewPopup();
     if (ret && ret->init(ret->m_width, ret->m_height)) {
+        ret->setup();
         ret->autorelease();
         return ret; 
     }
