@@ -49,8 +49,8 @@ jobs:
         run: |
           mkdir -p unzipped
           tar -zxvf ./downloads/resources.tar.gz -C ./unzipped
-          unzip ./downloads/onnxruntime-nupkg.zip -d ./unzipped/onnxruntime-dml
-          unzip ./downloads/ffmpeg.zip -d ./unzipped
+          7z x ./downloads/onnxruntime-nupkg.zip -o./unzipped/onnxruntime-dml
+          7z x ./downloads/ffmpeg.zip -o./unzipped
           ls -al unzipped
 
 
