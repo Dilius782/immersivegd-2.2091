@@ -6,9 +6,10 @@
 
 SelectDevicePopup* SelectDevicePopup::create(SelectDevicePopupData data) {
     auto ret = new SelectDevicePopup();
-    if (ret && ret->init(ret->m_width, ret->m_height, data)) {
-        ret->autorelease();
-        return ret; 
+    if (ret && ret->init(ret->m_width, ret->m_height)) {
+    ret->setup(data);
+    ret->autorelease();
+    return ret;
     }
     CC_SAFE_DELETE(ret);
     return nullptr;
