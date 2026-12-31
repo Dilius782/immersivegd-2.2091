@@ -22,7 +22,7 @@ VideoPreviewPopup* VideoPreviewPopup::create() {
     return nullptr;
 }
 
-bool VideoPreviewPopup::setup(int) {
+bool VideoPreviewPopup::setup() {
     // m_closeBtn->setVisible(false);
     setTitle("Video Preview");
     setID("video-preview-popup"_spr);
