@@ -29,7 +29,7 @@ protected:
 
 public:
     static VideoPreviewPopup* create();
-    bool setup() override;
+    bool setup();
     void setupCameraPreview();
 
     void onClose(CCObject* obj) override;
