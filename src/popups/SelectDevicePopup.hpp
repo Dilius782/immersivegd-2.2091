@@ -10,7 +10,7 @@ struct SelectDevicePopupData {
     std::function<void(std::string)> m_callback;
 };
 
-class SelectDevicePopup : public Popup<SelectDevicePopupData> {
+class SelectDevicePopup : public Popup {
 protected:
     const float m_width = 250.f;
     const float m_height = 120.f;
@@ -19,7 +19,7 @@ protected:
 
 public:
     static SelectDevicePopup* create(SelectDevicePopupData data);
-    bool setup(SelectDevicePopupData data) override;
+    bool setup(SelectDevicePopupData data);
     void onClose(CCObject* obj) override;
 };
 
