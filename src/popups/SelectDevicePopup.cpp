@@ -6,7 +6,7 @@
 
 SelectDevicePopup* SelectDevicePopup::create(SelectDevicePopupData data) {
     auto ret = new SelectDevicePopup();
-    if (ret && ret->initAnchored(ret->m_width, ret->m_height, data)) {
+    if (ret && ret->init(ret->m_width, ret->m_height, data)) {
         ret->autorelease();
         return ret; 
     }
