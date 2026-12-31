@@ -14,14 +14,13 @@
 
 VideoPreviewPopup* VideoPreviewPopup::create() {
     auto ret = new VideoPreviewPopup();
-    if (ret && ret->initAnchored(ret->m_width, ret->m_height, 0)) {
+    if (ret && ret->init(ret->m_width, ret->m_height)) {
         ret->autorelease();
         return ret; 
     }
     CC_SAFE_DELETE(ret);
     return nullptr;
 }
-
 
 bool VideoPreviewPopup::setup(int) {
     // m_closeBtn->setVisible(false);
