@@ -6,7 +6,7 @@
 #include "../pose/PoseFrame.hpp"
 #include "../pose/PoseResolver.hpp"
 
-class VideoPreviewPopup : public Popup<int> {
+class VideoPreviewPopup : public Popup {
 protected:
     const float m_width = 430.f;
     const float m_height = 290.f;
@@ -29,7 +29,7 @@ protected:
 
 public:
     static VideoPreviewPopup* create();
-    bool setup(int) override;
+    bool setup() override;
     void setupCameraPreview();
 
     void onClose(CCObject* obj) override;
